@@ -1,6 +1,6 @@
 # Santino Chamia
 
-Cloud / DevOps Engineer at Teracloud. I work on AWS, Kubernetes (EKS), Terraform and CI/CD: migrating Windows/.NET applications to containers, running production infrastructure and handling incidents.
+Cloud / DevOps Engineer at Teracloud, with experience running production environments on AWS. I work on cloud infrastructure architecture, containers on Kubernetes (EKS), infrastructure as code with Terraform, and deployment automation with CI/CD and GitOps. I also handle AWS security and governance, observability, incident response, and Linux and Windows application migrations.
 
 - AWS Certified Solutions Architect Associate.
 - Information Systems Engineer (UTN FRC). Now studying for a Bachelor's degree in Artificial Intelligence (UTN).
